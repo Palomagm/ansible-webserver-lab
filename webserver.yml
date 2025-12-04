@@ -1,0 +1,10 @@
+---
+- name: Playbook de prueba desde GitHub
+  hosts: localhost
+  connection: local
+  gather_facts: no
+
+  tasks:
+    - name: Mostrar mensaje de prueba
+      ansible.builtin.debug:
+        msg: "Este archivo webserver.yml fue ejecutado por AWS Systems Manager"
